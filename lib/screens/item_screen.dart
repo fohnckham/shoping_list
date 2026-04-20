@@ -21,7 +21,7 @@ class _ItemScreenState extends State<ItemScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
         appBar: AppBar(
-          title: const Text('ထွၼ်မေးၶူဝ်းၵုၼ်ႇ'),
+          title: const Text('ၶူဝ်းၵုၼ်ႇ'),
           centerTitle: true,
           elevation: 0,
         ),
